@@ -1,0 +1,76 @@
+body{
+    background-color: #f7ecde;
+    
+}
+
+
+hr{border: 1px ,rgb(0, 0, 0) , dotted ;
+height: 2px;
+
+}
+
+h4{
+     font-family: "Righteous", sans-serif;
+     background-image: linear-gradient(to right,#3ca55c,#b5ac49);
+     background-clip: text;
+     color: transparent;
+}
+
+.sam{
+ display: flex;
+ justify-content: center;
+}
+.obtn{
+    
+    width: 150px;
+    
+    
+}
+.modal {
+    font-family: "PT Sans Caption", sans-serif;
+    color: #352e28;
+}
+
+.modal .circles span {
+    width: 20px;
+    height: 20px;
+}
+.modal .modal-title {
+    font-family: "Bree Serif", serif;
+    color: #352e28;
+}
+li {
+    font-size: 18px;
+}
+ul li i {
+    color: #BB4120;
+}
+
+
+h1 {
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    padding: 8px 0;
+    position: relative;
+    display: inline-block;
+}
+h1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 10px;
+    width: 100%;
+    height: 25%;
+    background-color: #FEC260;
+    z-index: -1;
+    transition: all .5s ease-in-out;
+}
+h1:hover::before {
+    height: 50%;
+}
+.is-invalid {
+    border: 2px solid red !important;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+  }
+
+

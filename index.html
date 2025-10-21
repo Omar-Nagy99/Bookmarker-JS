@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Righteous&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css"
+        integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <section class="container col-md-12 p-sm-5 ">
+
+        <div class="text-center ">
+            <h1 class="mb-5">Bookmarker</h1>
+
+            <hr>
+            <h4 class="mb-5 mt-4">
+                <i class="fa-solid fa-bookmark"></i>
+                Bookmark your favorite sites
+                <i class="fa-solid fa-bookmark"></i>
+            </h4>
+        </div>
+
+
+        <div class="">
+            <h6><i class="fa-solid fa-book-bookmark"></i>
+                Site Name
+
+            </h6>
+
+            <input type="text" id="name" class="form-control mb-4" placeholder="Bookmark Name">
+
+            <h6><i class="fa-solid fa-link"></i>
+                Site URL
+            </h6>
+            <input type="url" id="Burl" class="form-control mb-4" placeholder="website url">
+
+            <div class="sam">
+                <button class="btn btn-danger obtn mb-4" onclick="addproduct()">submit</button>
+            </div>
+            <hr>
+        </div>
+
+        <table class="table ">
+            <thead class="bg">
+                <tr>
+                    <th scope="col">index</th>
+                    <th scope="col">Website Name</th>
+                    <th scope="col">Visit</th>
+                    <th scope="col">Delete</th>
+                </tr>
+            </thead>
+            <tbody class="table-group-divider" id="data">
+
+            </tbody>
+        </table>
+
+
+    </section>
+    <div class="modal" id="Bmodal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content p-3">
+                <div class="modal-header d-flex justify-content-between">
+                    <div class="circles d-flex align-items-center">
+                        <span class="rounded-circle bg-danger d-inline-block me-3"></span>
+                        <span class="rounded-circle bg-warning d-inline-block me-3"></span>
+                        <span class="rounded-circle bg-success d-inline-block me-3"></span>
+                    </div>
+                    <button data-bs-dismiss="modal" class=" btn-close" type="button"></button>
+
+                </div>
+                <div id="teta" class="modal-body"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"
+        integrity="sha512-HvOjJrdwNpDbkGJIG2ZNqDlVqMo77qbs4Me4cah0HoDrfhrbA+8SBlZn1KrvAQw7cILLPFJvdwIgphzQmMm+Pw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</body>
+
+</html>
